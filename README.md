@@ -4,6 +4,7 @@ I'm Thebdey. I make software, mostly web stuff. I freelance, and when I have fre
 
 A lot of my ideas start from something that annoys me, or something I wish existed in Khmer. ReanEy is one of them. It helps students figure out what major to pick. Other projects are just me trying things to see if they work. 
 
+
 🛠 Tools I work with:
  
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -11,6 +12,7 @@ A lot of my ideas start from something that annoys me, or something I wish exist
 ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Laravel](https://img.shields.io/badge/LARAVEL-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
  
+
 🎮 Outside code:
  
 - Video games
