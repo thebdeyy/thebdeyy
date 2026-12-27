@@ -1,9 +1,9 @@
-### Hi there 👋
+# Hi there 👋
  
-I'm Thebdey, a Software Engineering graduate from Cambodia.
- 
-I do freelance work and like open source. Some of my projects are made for Khmer users.
- 
+I'm Thebdey. I make software, mostly web stuff. I freelance, and when I have free time I work on my own open source projects.
+
+A lot of my ideas start from something that annoys me, or something I wish existed in Khmer. ReanEy is one of them. It helps students figure out what major to pick. Other projects are just me trying things to see if they work. 
+
 🛠 Tools I work with:
  
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -25,4 +25,10 @@ I do freelance work and like open source. Some of my projects are made for Khmer
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=thebdeyy&show_icons=true&theme=github_dark&hide_border=true)
  
 </details>
+ 
+🎮 Outside code:
+ 
+- Video games
+- Photography and filming
+- Video editing
  
